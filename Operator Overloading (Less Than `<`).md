@@ -25,7 +25,21 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+    class A:
+         def __init__(self, a):
+             self.a = a
 
+         def __lt__(self, o):
+             if self.a < o.a:
+                 return "ob1 is less than ob2"
+             else:
+                 return "ob2 is less than ob1"
+
+    ob1 = A(2)
+    ob2 = A(3)
+    print(ob1 < ob2)
 ## Output
+<img width="538" height="161" alt="753294847-5f4bb573-db7e-4de5-ae67-03c4a54f8749" src="https://github.com/user-attachments/assets/c057ea82-db5f-477e-959e-59221d5344c6" />
 
 ## Result
+Thus, the Python program demonstrating operator overloading for the less-than (<) operator using lt() was written, executed, and verified successfully.
